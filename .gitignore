@@ -1,0 +1,26 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Secrets / local
+*.pem
+.env
+.env.*
+
+# SwiftPM
+.swiftpm/
+Package.resolved
+
+# Generated (keep project.yml as source of truth; regenerate with xcodegen)
+# MacVNC.xcodeproj is committed for convenience after xcodegen

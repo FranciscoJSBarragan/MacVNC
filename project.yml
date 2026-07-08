@@ -1,0 +1,43 @@
+name: MacVNC
+options:
+  bundleIdPrefix: com.macvnc
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  developmentLanguage: es
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+targets:
+  MacVNC:
+    type: application
+    platform: macOS
+    sources:
+      - path: MacVNC
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macvnc.app
+        PRODUCT_NAME: MacVNC
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: MacVNC/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_ENTITLEMENTS: MacVNC/MacVNC.entitlements
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: true
+        COMBINE_HIDPI_IMAGES: true
+        LD_RUNPATH_SEARCH_PATHS: "@executable_path/../Frameworks"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_EMIT_LOC_STRINGS: YES
+    info:
+      path: MacVNC/Info.plist
+      properties:
+        CFBundleName: MacVNC
+        CFBundleDisplayName: MacVNC
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        LSUIElement: true
+        NSHighResolutionCapable: true
+        NSPrincipalClass: NSApplication
